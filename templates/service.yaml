@@ -10,7 +10,7 @@ spec:
   selector:
     app: {{ $name }}
   ports:
-    - port: {{ $svc.service.port }}
-      targetPort: {{ $svc.containerPort }}
+    - port: {{ $svc.port }}
+      targetPort: {{ $svc.port }}
 {{- end }}
 {{- end }}
